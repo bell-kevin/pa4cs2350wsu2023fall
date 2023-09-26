@@ -1,0 +1,85 @@
+/*
+color scheme:
+Dark blue:
+Lighest blue #336078
+Ligher blue #19475F
+Dark blue #083045
+Darker blue #021E2D
+Darkest blue #001018
+
+Yellow:
+Lightest Yellow #FFF2BF
+Lighter Yellow #FFEA96
+Yellow #EED369
+Darker Yellow #CDB041
+Darkest Yellow AA8E21
+*/
+
+/* Common Style */
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: 'Lora', serif;
+    background-image: url('../resources/stardust.png');
+    background-color: #021E2D;
+    color: #EED369;
+    box-sizing: border-box;
+  }
+  
+  header {
+    padding-top: 60px;
+    height: 120px;
+    background: url('../resources/science.png') repeat-x center;
+    margin: 0 -48px 24px -48px;
+  }
+  
+  header p {
+    height: 82px;
+    width: 420px;
+    background-color: #021E2D;
+    color: #FFF2BF;
+    font-size: 46px;
+    text-align: center;
+    margin: 0 auto;
+    line-height: 82px;
+    border-radius: 86px;
+    font-weight: bold;
+  }
+  
+  /* Navigation Style */
+  
+  nav ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+  }
+  
+  nav a:link,
+  nav a:visited {
+    background-color: #FFF2BF;
+    color: #021E2D;
+    display: block;
+    height: 46px;
+    width: 180px;
+    line-height: 46px;
+    border: 2px solid #021E2D;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 24px;
+    font-size: 20px;
+    font-weight: bolder;
+  }
+  
+  nav a:hover {
+    background-color: #FFEA96;
+    color: #001018;
+  }
+  
+  /* Additional Styles */
+  
+  h1 {
+    text-align: center;
+  }
+
+  
